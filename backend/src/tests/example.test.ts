@@ -1,0 +1,6 @@
+/* // ...existing code...
+test("Prueba de ejemplo", () => {
+  // ...existing code...
+  expect(true).toBe(true);
+});
+ */
