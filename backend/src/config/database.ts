@@ -71,7 +71,7 @@ const initializeFirebase = async () => {
 };
 
 // Inicializar Firestore de manera asíncrona
-let firestore: any = null;
+let firestore: ReturnType<typeof getFirestore>;
 
 initializeFirebase()
   .then((fs) => {

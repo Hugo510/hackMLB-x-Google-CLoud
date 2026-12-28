@@ -23,7 +23,7 @@ flowchart LR
 
 ## Running the components
 
-- **backend/** — Copy .env.example to .env locally. Configure a development Redis instance, the service port and access to your own Google Cloud resources. Run npm ci, npm run build and npm run dev. Unit tests run with npm test.
+- **backend/** — Copy .env.example to .env locally. Configure a development Redis instance, the service port and access to your own Google Cloud resources. Run npm ci, npm run build and npm run dev. Run npm test to check game event pagination and publication. The tests mock Firestore and Pub/Sub and run without cloud credentials.
 - **mobile/** — Run npm ci, configure the API endpoint using .env.example and run npm start. Open the Expo QR code on a phone that can reach the API.
 - **data-tests/** — In a Python virtual environment run python -m pip install requests, then python mlb_api_tests.py. Inspect mlb_api_results/ for game states, timestamps, rosters and schedules. These scripts make live requests.
 
